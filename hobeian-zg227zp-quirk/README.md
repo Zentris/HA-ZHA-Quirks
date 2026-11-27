@@ -71,3 +71,8 @@ docker logs homeassistant | grep -i 0xFAB3`
 Prüfen, ob das Gerät sich als `HOBEIAN` / `ZG-227ZP` meldet (ZHA → Gerät → Zigbee-Geräteinfo). Bei
 anderem Hersteller-/Modellstring die Zeile `.applies_to(...)` in `hobeian_zg227zp.py` ergänzen und
 bitte die Diagnose (JSON) bereitstellen.
+
+----
+## Ausgabe in HA mit ZHA Quirk
+
+![HA-ZHA-PIC-1](HA-ZHA-PIC-1.png)
