@@ -1,6 +1,3 @@
-<<<<<<< Updated upstream
-# HA-ZHA-Quirks
-=======
 # HA-ZHA-Quirks
 
 Sammlung verschiedener Quirks zum Betreiben von Sensoren, welche durch ZHA nur unvollständig unterstüzt werden.
@@ -8,4 +5,3 @@ Sammlung verschiedener Quirks zum Betreiben von Sensoren, welche durch ZHA nur u
 ## Installation
 
 => siehe README in den jeweiligen Quirks-Ordnern
->>>>>>> Stashed changes
